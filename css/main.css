@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+}
+html{
+    scroll-behavior:smooth;
+}
+body{
+    font-family: "Rubik", sans-serif;
+    font-weight: 400;
+    background-color: whitesmoke;
+    
+}
+img{
+    max-width: 100%;
+}
+a{
+    text-decoration: none;
+    color: azure;
+}
+.wrapper ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    float: right;
+    list-style: none;
+    width: 80%;
+    margin-top: 30px;
+    font-size: 20px;
+}
+header{   
+    padding: 12px;
+    background-color: pink;
+}
+.wrapper form input[type="search"]{
+    padding: 10px;
+    width: 350px;
+    font-family: "Rubik";
+    font-size: 20px;
+}
+.container{
+    background-color: rgb(212, 128, 142);
+    margin: 20px;
+    padding: 30px;
+    border-radius: 20px;
+    width: 200px;
+}
+.container ul li{
+    font-size: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid;
+    color: azure;
+    transition: transform 0.2s;
+}
+.container ul li:hover{
+    transform: translateX(5px);
+}
+.container ul li:last-child{
+    border-bottom: none;
+    padding-bottom: 0;
+}
+nav{
+    display: flex;
+}
+main{
+    margin-left: 100px;
+    display: flex;
+    align-items: stretch;
+    flex-wrap: wrap;
+}
+.card-wrapper{
+    background-color: rgb(212, 128, 142);
+    margin: 20px;
+    padding: 40px;
+    border-radius: 15px;
+    width: 150px;
+    height: 270px;
+    flex-direction:column;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.2s;
+}
+.card-wrapper:hover{
+    transform: translateY(-5px);
+    background-color: rgb(215, 150, 161);
+}
+.card-wrapper img{
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+footer{
+    background-color: pink;
+    color: azure;
+    margin-top: 20%;
+    padding: 30px 40px;
+}
+.footer-content{
+    max-width: 1200px;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.socials{
+    margin-left: 20px;
+    cursor: pointer;
+    justify-content: space-around ;
+    display: flex;
+    gap: 40px;
+}
+button{
+    font-family: "Rubik";
+    width: 200px;
+    background-color: rgb(212, 128, 142);
+    color: azure;
+    border-style: none;
+    border-radius: 15px;
+    padding: 10px 5px;
+    margin-right:50px;
+    transition: transform 0.2s;
+}
+button:hover{
+    background-color: rgb(215, 150, 161);
+    width: 200px;
+    transform: scale(105%);
+}
+.form{
+    display: flex;
+    margin-top: 25px;
+    align-items: center;
+}
+input[type="email"]{
+    font-family: "Rubik";
+    width: 220px;
+    padding: 7px;
+}
+.text h1{
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+.cards{
+    color: black;
+}
+main p{
+    font-size: 23px ;
+}
+.recipes{
+    display: grid;
+    max-width: 1000px;
+}
+.recipes ul{
+    font-size: 20px;
+}
+aside{
+    align-self: flex-start;
+}
